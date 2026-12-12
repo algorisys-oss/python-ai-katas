@@ -1,0 +1,26 @@
+.complete-button {
+  padding: 6px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--bg-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.complete-button:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.complete-button--done {
+  border-color: var(--success);
+  background: transparent;
+  color: var(--success);
+  cursor: default;
+}
+
+.embedded-placeholder {
+  padding: 80px 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}

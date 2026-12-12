@@ -8,6 +8,7 @@ set -euo pipefail
 # What it does:
 #   1. Exports the kata index from backend/python/app/routes/katas.py to
 #      frontend/public/katas-index.json
+#      and derives the SkillzEngine catalog and learning paths from it
 #   2. Copies backend/python/content/ to frontend/public/content/
 #   3. Runs the Vite build with VITE_STATIC_BUILD=true and the configured
 #      base path, producing frontend/dist/
@@ -88,6 +89,8 @@ print(json.dumps(out, indent=2))
 " > "$INDEX_OUT"
 cd "$REPO_ROOT"
 
+node "$REPO_ROOT/frontend/scripts/skillzengine-catalog.mjs"
+
 # --- 2. Copy kata markdown content (per-language) --------------------------
 
 CONTENT_DST="$REPO_ROOT/frontend/public/content"
@@ -109,6 +112,11 @@ if [[ -d "$RUST_CONTENT" ]]; then
 else
     warn "Rust content not found at $RUST_CONTENT — skipping (Rust katas will 404 on the static deploy)."
 fi
+
+# A Windows checkout may have CRLF endings, which the app's Markdown code-block
+# patterns don't match (the Code tab would come up empty).
+find "$CONTENT_DST" -name '*.md' -exec sed -i.bak 's/\r$//' {} +
+find "$CONTENT_DST" -name '*.bak' -delete
 
 # --- 3. Vite build ----------------------------------------------------------
 

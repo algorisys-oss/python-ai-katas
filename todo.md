@@ -28,6 +28,7 @@
 - [x] Live plots (loss, accuracy, gradients)
 - [x] Per-kata output caching across navigation
 - [x] Reset to original functionality
+- [x] SkillzEngine embedded mode and kata catalog (see docs/skillzengine-embedded-mode.md)
 - [ ] Save versions for logged-in users
 
 ---

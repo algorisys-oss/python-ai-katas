@@ -15,6 +15,12 @@
   flex-wrap: wrap;
 }
 
+/* SkillzEngine floats a Fullscreen button over the top right corner: keep clear of it. */
+.kata-page__header--embedded {
+  justify-content: flex-start;
+  padding-right: 136px;
+}
+
 .kata-page__info {
   display: flex;
   flex-direction: column;
@@ -76,6 +82,10 @@
   overflow-y: auto;
   padding: 24px 32px;
   max-width: 860px;
+}
+
+.kata-page__complete {
+  margin-top: 32px;
 }
 
 .kata-page__loading,

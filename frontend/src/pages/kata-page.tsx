@@ -4,6 +4,8 @@ import KataWorkspace from "../components/kata-workspace/kata-workspace";
 import MarkdownContent from "../components/markdown-content/markdown-content";
 import { apiGetText } from "../lib/api-client";
 import { PHASE_NAMES } from "../lib/constants";
+import { isEmbedded } from "../skillzengine/bridge";
+import CompleteButton from "../skillzengine/complete-button";
 import "./kata-page.css";
 
 type Tab = "concept" | "code";
@@ -53,7 +55,7 @@ export default function KataPage() {
 
   return (
     <div class="kata-page">
-      <div class="kata-page__header">
+      <div class="kata-page__header" classList={{ "kata-page__header--embedded": isEmbedded }}>
         <div class="kata-page__info">
           <span class="kata-page__phase">
             Phase {params.phaseId} — {phaseName()}
@@ -76,6 +78,9 @@ export default function KataPage() {
             Code
           </button>
         </div>
+        <Show when={isEmbedded}>
+          <CompleteButton kataId={params.kataId ?? ""} />
+        </Show>
       </div>
       <div class="kata-page__content">
         <Show when={activeTab() === "concept"}>
@@ -85,6 +90,11 @@ export default function KataPage() {
             </Show>
             <Show when={!content.loading && content()}>
               <MarkdownContent source={content()!} />
+              <Show when={isEmbedded}>
+                <div class="kata-page__complete">
+                  <CompleteButton kataId={params.kataId ?? ""} />
+                </div>
+              </Show>
             </Show>
             <Show when={!content.loading && !content()}>
               <p class="kata-page__empty">

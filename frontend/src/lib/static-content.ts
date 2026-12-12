@@ -17,7 +17,7 @@ interface IndexEntry {
 
 let indexPromise: Promise<Record<string, IndexEntry>> | null = null;
 
-function loadIndex(): Promise<Record<string, IndexEntry>> {
+export function loadIndex(): Promise<Record<string, IndexEntry>> {
   if (!indexPromise) {
     indexPromise = fetch(`${BASE}katas-index.json`).then((r) => {
       if (!r.ok) throw new Error(`Failed to load kata index: ${r.status}`);

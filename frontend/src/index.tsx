@@ -7,6 +7,8 @@ import FoundationalAi from "./pages/foundational-ai";
 import TraditionalAiMl from "./pages/traditional-ai-ml";
 import KataPage from "./pages/kata-page";
 import NotFound from "./pages/not-found";
+import { isEmbedded } from "./skillzengine/bridge";
+import { openRequestedKata } from "./skillzengine/katas";
 import "./global.css";
 
 const root = document.getElementById("root");
@@ -30,7 +32,7 @@ function TraditionalAiMlRedirect() {
 // SolidJS Router's `base` prop.
 const routerBase = import.meta.env.BASE_URL.replace(/\/$/, "") || undefined;
 
-render(
+const start = () => render(
   () => (
     <Router root={App} base={routerBase}>
       <Route path="/" component={Landing} />
@@ -48,3 +50,10 @@ render(
   ),
   root
 );
+
+if (isEmbedded) {
+  // If the kata list doesn't load, the shell still renders, with its placeholder.
+  openRequestedKata().catch(console.error).then(start);
+} else {
+  start();
+}

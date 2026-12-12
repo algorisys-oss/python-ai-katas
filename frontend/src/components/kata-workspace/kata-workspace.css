@@ -7,6 +7,8 @@
 .kata-workspace__resizable {
   display: flex;
   flex: 1;
+  /* Long code lines scroll inside their panel instead of pushing the output off-screen. */
+  min-width: 0;
 }
 
 .kata-workspace__panel {
