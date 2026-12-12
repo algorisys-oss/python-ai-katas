@@ -1,0 +1,197 @@
+{
+  "name": "Traditional AI/ML with Python",
+  "description": "Classical AI and machine learning: data wrangling, regression, classification, evaluation, clustering, ensembles, pipelines, time series, reinforcement learning and productionizing, with Python code that runs in the browser.",
+  "role": "ai-engineer",
+  "tech_stack": [
+    "Python",
+    "Machine Learning",
+    "AI"
+  ],
+  "kata_app_url": "https://algorisys-oss.github.io/python-ai-katas/",
+  "is_active": true,
+  "phases": [
+    {
+      "id": "traditional-ai-ml-phase-0",
+      "name": "Phase 0: What is AI?",
+      "description": "5 katas, from \"What is AI?\" to \"Knowledge representation\".",
+      "kata_ids": [
+        "what-is-ai",
+        "rule-based-systems",
+        "search-algorithms",
+        "heuristics-and-cost",
+        "knowledge-representation"
+      ],
+      "passing_score": 60,
+      "order": 1
+    },
+    {
+      "id": "traditional-ai-ml-phase-1",
+      "name": "Phase 1: Data Wrangling",
+      "description": "7 katas, from \"Tabular data basics\" to \"Exploratory data analysis\".",
+      "kata_ids": [
+        "tabular-data-basics",
+        "missing-values",
+        "outlier-detection",
+        "encoding-categorical-variables",
+        "feature-scaling",
+        "train-test-split",
+        "exploratory-data-analysis"
+      ],
+      "passing_score": 60,
+      "order": 2
+    },
+    {
+      "id": "traditional-ai-ml-phase-2",
+      "name": "Phase 2: Supervised Learning: Regression",
+      "description": "7 katas, from \"Simple linear regression\" to \"Regression diagnostics\".",
+      "kata_ids": [
+        "simple-linear-regression",
+        "multiple-linear-regression",
+        "polynomial-regression",
+        "regularization-ridge",
+        "regularization-lasso",
+        "elastic-net",
+        "regression-diagnostics"
+      ],
+      "passing_score": 60,
+      "order": 3
+    },
+    {
+      "id": "traditional-ai-ml-phase-3",
+      "name": "Phase 3: Supervised Learning: Classification",
+      "description": "7 katas, from \"K-nearest neighbors\" to \"Imbalanced classes\".",
+      "kata_ids": [
+        "k-nearest-neighbors",
+        "logistic-regression",
+        "decision-trees",
+        "support-vector-machines",
+        "naive-bayes",
+        "multiclass-strategies",
+        "imbalanced-classes"
+      ],
+      "passing_score": 60,
+      "order": 4
+    },
+    {
+      "id": "traditional-ai-ml-phase-4",
+      "name": "Phase 4: Model Evaluation & Selection",
+      "description": "6 katas, from \"Accuracy and its limits\" to \"Bias-variance tradeoff\".",
+      "kata_ids": [
+        "accuracy-and-its-limits",
+        "precision-recall-f1",
+        "roc-and-auc",
+        "cross-validation",
+        "hyperparameter-tuning",
+        "bias-variance-tradeoff"
+      ],
+      "passing_score": 60,
+      "order": 5
+    },
+    {
+      "id": "traditional-ai-ml-phase-5",
+      "name": "Phase 5: Unsupervised Learning",
+      "description": "6 katas, from \"K-means clustering\" to \"Anomaly detection\".",
+      "kata_ids": [
+        "k-means-clustering",
+        "hierarchical-clustering",
+        "dbscan",
+        "pca-for-dimensionality-reduction",
+        "t-sne-visualization",
+        "anomaly-detection"
+      ],
+      "passing_score": 60,
+      "order": 6
+    },
+    {
+      "id": "traditional-ai-ml-phase-6",
+      "name": "Phase 6: Ensemble Methods",
+      "description": "7 katas, from \"Bagging intuition\" to \"Stacking\".",
+      "kata_ids": [
+        "bagging-intuition",
+        "random-forests",
+        "boosting-intuition",
+        "adaboost",
+        "gradient-boosting",
+        "xgboost",
+        "stacking"
+      ],
+      "passing_score": 60,
+      "order": 7
+    },
+    {
+      "id": "traditional-ai-ml-phase-7",
+      "name": "Phase 7: Feature Engineering & Pipelines",
+      "description": "6 katas, from \"Feature creation\" to \"Custom transformers\".",
+      "kata_ids": [
+        "feature-creation",
+        "feature-selection",
+        "text-features",
+        "datetime-features",
+        "sklearn-pipelines",
+        "custom-transformers"
+      ],
+      "passing_score": 60,
+      "order": 8
+    },
+    {
+      "id": "traditional-ai-ml-phase-8",
+      "name": "Phase 8: Time Series & Sequential Data",
+      "description": "6 katas, from \"Time series basics\" to \"Sequence classification\".",
+      "kata_ids": [
+        "time-series-basics",
+        "autocorrelation",
+        "arima",
+        "exponential-smoothing",
+        "forecasting-evaluation",
+        "sequence-classification"
+      ],
+      "passing_score": 60,
+      "order": 9
+    },
+    {
+      "id": "traditional-ai-ml-phase-9",
+      "name": "Phase 9: Reinforcement Learning",
+      "description": "7 katas, from \"Markov decision processes\" to \"Environment design\".",
+      "kata_ids": [
+        "markov-decision-processes",
+        "value-functions",
+        "policy-iteration",
+        "q-learning",
+        "sarsa",
+        "multi-armed-bandits",
+        "environment-design"
+      ],
+      "passing_score": 60,
+      "order": 10
+    },
+    {
+      "id": "traditional-ai-ml-phase-10",
+      "name": "Phase 10: Probabilistic & Bayesian Methods",
+      "description": "5 katas, from \"Bayesian thinking\" to \"Bayesian optimization\".",
+      "kata_ids": [
+        "bayesian-thinking",
+        "maximum-likelihood-estimation",
+        "map-estimation",
+        "gaussian-mixture-models",
+        "bayesian-optimization"
+      ],
+      "passing_score": 60,
+      "order": 11
+    },
+    {
+      "id": "traditional-ai-ml-phase-11",
+      "name": "Phase 11: Productionizing ML",
+      "description": "6 katas, from \"Model serialization\" to \"Responsible AI\".",
+      "kata_ids": [
+        "model-serialization",
+        "data-drift-detection",
+        "experiment-tracking",
+        "ab-testing-for-models",
+        "interpretability",
+        "responsible-ai"
+      ],
+      "passing_score": 60,
+      "order": 12
+    }
+  ]
+}

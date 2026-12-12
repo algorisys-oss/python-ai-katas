@@ -1,0 +1,1146 @@
+{
+  "version": 1,
+  "app": "python-ai-katas",
+  "capabilities": {
+    "needs_token": false
+  },
+  "tracks": [
+    {
+      "key": "foundational-ai",
+      "name": "Foundational AI",
+      "prefix": "/python/foundational-ai"
+    },
+    {
+      "key": "traditional-ai-ml",
+      "name": "Traditional AI/ML",
+      "prefix": "/python/traditional-ai-ml"
+    }
+  ],
+  "katas": [
+    {
+      "id": "what-is-data",
+      "title": "What is data?",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 0: Foundations (Before ML)",
+      "path": "/python/foundational-ai/0/what-is-data",
+      "description": ""
+    },
+    {
+      "id": "what-is-a-feature",
+      "title": "What is a feature?",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 0: Foundations (Before ML)",
+      "path": "/python/foundational-ai/0/what-is-a-feature",
+      "description": ""
+    },
+    {
+      "id": "what-is-noise",
+      "title": "What is noise?",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 0: Foundations (Before ML)",
+      "path": "/python/foundational-ai/0/what-is-noise",
+      "description": ""
+    },
+    {
+      "id": "what-is-signal",
+      "title": "What is signal?",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 0: Foundations (Before ML)",
+      "path": "/python/foundational-ai/0/what-is-signal",
+      "description": ""
+    },
+    {
+      "id": "visualizing-distributions",
+      "title": "Visualizing distributions",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 0: Foundations (Before ML)",
+      "path": "/python/foundational-ai/0/visualizing-distributions",
+      "description": ""
+    },
+    {
+      "id": "constant-predictor",
+      "title": "Constant predictor",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/constant-predictor",
+      "description": ""
+    },
+    {
+      "id": "mean-predictor",
+      "title": "Mean predictor",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/mean-predictor",
+      "description": ""
+    },
+    {
+      "id": "distance-based-prediction",
+      "title": "Distance-based prediction",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/distance-based-prediction",
+      "description": ""
+    },
+    {
+      "id": "linear-regression",
+      "title": "Linear regression",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/linear-regression",
+      "description": ""
+    },
+    {
+      "id": "loss-functions",
+      "title": "Loss functions",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/loss-functions",
+      "description": ""
+    },
+    {
+      "id": "error-surfaces",
+      "title": "Error surfaces",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/error-surfaces",
+      "description": ""
+    },
+    {
+      "id": "overfitting-vs-underfitting",
+      "title": "Overfitting vs underfitting",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 1: What Does It Mean to Learn?",
+      "path": "/python/foundational-ai/1/overfitting-vs-underfitting",
+      "description": ""
+    },
+    {
+      "id": "manual-gradient-descent",
+      "title": "Manual gradient descent",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 2: Optimization",
+      "path": "/python/foundational-ai/2/manual-gradient-descent",
+      "description": ""
+    },
+    {
+      "id": "learning-rate-experiments",
+      "title": "Learning rate experiments",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 2: Optimization",
+      "path": "/python/foundational-ai/2/learning-rate-experiments",
+      "description": ""
+    },
+    {
+      "id": "convergence-vs-divergence",
+      "title": "Convergence vs divergence",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 2: Optimization",
+      "path": "/python/foundational-ai/2/convergence-vs-divergence",
+      "description": ""
+    },
+    {
+      "id": "visualizing-loss-curves",
+      "title": "Visualizing loss curves",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 2: Optimization",
+      "path": "/python/foundational-ai/2/visualizing-loss-curves",
+      "description": ""
+    },
+    {
+      "id": "pytorch-tensors",
+      "title": "PyTorch tensors",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 2: Optimization",
+      "path": "/python/foundational-ai/2/pytorch-tensors",
+      "description": ""
+    },
+    {
+      "id": "autograd",
+      "title": "Autograd",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 2: Optimization",
+      "path": "/python/foundational-ai/2/autograd",
+      "description": ""
+    },
+    {
+      "id": "single-neuron",
+      "title": "Single neuron",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 3: Artificial Neural Networks (ANN)",
+      "path": "/python/foundational-ai/3/single-neuron",
+      "description": ""
+    },
+    {
+      "id": "multi-layer-perceptron",
+      "title": "Multi-layer perceptron",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 3: Artificial Neural Networks (ANN)",
+      "path": "/python/foundational-ai/3/multi-layer-perceptron",
+      "description": ""
+    },
+    {
+      "id": "activation-functions",
+      "title": "Activation functions",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 3: Artificial Neural Networks (ANN)",
+      "path": "/python/foundational-ai/3/activation-functions",
+      "description": ""
+    },
+    {
+      "id": "vanishing-gradients",
+      "title": "Vanishing gradients",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 3: Artificial Neural Networks (ANN)",
+      "path": "/python/foundational-ai/3/vanishing-gradients",
+      "description": ""
+    },
+    {
+      "id": "dead-neurons",
+      "title": "Dead neurons",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 3: Artificial Neural Networks (ANN)",
+      "path": "/python/foundational-ai/3/dead-neurons",
+      "description": ""
+    },
+    {
+      "id": "handcrafted-vs-learned-features",
+      "title": "Handcrafted vs learned features",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 4: Representation Learning",
+      "path": "/python/foundational-ai/4/handcrafted-vs-learned-features",
+      "description": ""
+    },
+    {
+      "id": "pca-intuition",
+      "title": "PCA intuition",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 4: Representation Learning",
+      "path": "/python/foundational-ai/4/pca-intuition",
+      "description": ""
+    },
+    {
+      "id": "embeddings",
+      "title": "Embeddings",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 4: Representation Learning",
+      "path": "/python/foundational-ai/4/embeddings",
+      "description": ""
+    },
+    {
+      "id": "visualizing-hidden-layers",
+      "title": "Visualizing hidden layers",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 4: Representation Learning",
+      "path": "/python/foundational-ai/4/visualizing-hidden-layers",
+      "description": ""
+    },
+    {
+      "id": "why-dense-networks-fail-on-images",
+      "title": "Why dense networks fail on images",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 5: Convolutional Neural Networks (CNN)",
+      "path": "/python/foundational-ai/5/why-dense-networks-fail-on-images",
+      "description": ""
+    },
+    {
+      "id": "convolution-intuition",
+      "title": "Convolution intuition",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 5: Convolutional Neural Networks (CNN)",
+      "path": "/python/foundational-ai/5/convolution-intuition",
+      "description": ""
+    },
+    {
+      "id": "filters-as-pattern-detectors",
+      "title": "Filters as pattern detectors",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 5: Convolutional Neural Networks (CNN)",
+      "path": "/python/foundational-ai/5/filters-as-pattern-detectors",
+      "description": ""
+    },
+    {
+      "id": "feature-maps",
+      "title": "Feature maps",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 5: Convolutional Neural Networks (CNN)",
+      "path": "/python/foundational-ai/5/feature-maps",
+      "description": ""
+    },
+    {
+      "id": "pooling-effects",
+      "title": "Pooling effects",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 5: Convolutional Neural Networks (CNN)",
+      "path": "/python/foundational-ai/5/pooling-effects",
+      "description": ""
+    },
+    {
+      "id": "n-grams",
+      "title": "N-grams",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 6: Sequence Models",
+      "path": "/python/foundational-ai/6/n-grams",
+      "description": ""
+    },
+    {
+      "id": "rnn-intuition",
+      "title": "RNN intuition",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 6: Sequence Models",
+      "path": "/python/foundational-ai/6/rnn-intuition",
+      "description": ""
+    },
+    {
+      "id": "lstm-limitations",
+      "title": "LSTM limitations",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 6: Sequence Models",
+      "path": "/python/foundational-ai/6/lstm-limitations",
+      "description": ""
+    },
+    {
+      "id": "why-recurrence-struggles-at-scale",
+      "title": "Why recurrence struggles at scale",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 6: Sequence Models",
+      "path": "/python/foundational-ai/6/why-recurrence-struggles-at-scale",
+      "description": ""
+    },
+    {
+      "id": "attention-as-weighted-averaging",
+      "title": "Attention as weighted averaging",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 7: Attention & Transformers",
+      "path": "/python/foundational-ai/7/attention-as-weighted-averaging",
+      "description": ""
+    },
+    {
+      "id": "self-attention-visualization",
+      "title": "Self-attention visualization",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 7: Attention & Transformers",
+      "path": "/python/foundational-ai/7/self-attention-visualization",
+      "description": ""
+    },
+    {
+      "id": "positional-encoding",
+      "title": "Positional encoding",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 7: Attention & Transformers",
+      "path": "/python/foundational-ai/7/positional-encoding",
+      "description": ""
+    },
+    {
+      "id": "why-transformers-scale",
+      "title": "Why transformers scale",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 7: Attention & Transformers",
+      "path": "/python/foundational-ai/7/why-transformers-scale",
+      "description": ""
+    },
+    {
+      "id": "tokenization",
+      "title": "Tokenization",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 8: Large Language Models (LLMs)",
+      "path": "/python/foundational-ai/8/tokenization",
+      "description": ""
+    },
+    {
+      "id": "next-token-prediction",
+      "title": "Next-token prediction",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 8: Large Language Models (LLMs)",
+      "path": "/python/foundational-ai/8/next-token-prediction",
+      "description": ""
+    },
+    {
+      "id": "sampling-strategies",
+      "title": "Sampling strategies",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 8: Large Language Models (LLMs)",
+      "path": "/python/foundational-ai/8/sampling-strategies",
+      "description": ""
+    },
+    {
+      "id": "temperature-top-k-top-p",
+      "title": "Temperature, top-k, top-p",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 8: Large Language Models (LLMs)",
+      "path": "/python/foundational-ai/8/temperature-top-k-top-p",
+      "description": ""
+    },
+    {
+      "id": "emergence-through-scale",
+      "title": "Emergence through scale",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 8: Large Language Models (LLMs)",
+      "path": "/python/foundational-ai/8/emergence-through-scale",
+      "description": ""
+    },
+    {
+      "id": "chain-of-thought-as-latent-variables",
+      "title": "Chain-of-thought as latent variables",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 9: Reasoning Models",
+      "path": "/python/foundational-ai/9/chain-of-thought-as-latent-variables",
+      "description": ""
+    },
+    {
+      "id": "scratchpads",
+      "title": "Scratchpads",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 9: Reasoning Models",
+      "path": "/python/foundational-ai/9/scratchpads",
+      "description": ""
+    },
+    {
+      "id": "tool-usage",
+      "title": "Tool usage",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 9: Reasoning Models",
+      "path": "/python/foundational-ai/9/tool-usage",
+      "description": ""
+    },
+    {
+      "id": "planning-vs-prediction",
+      "title": "Planning vs prediction",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 9: Reasoning Models",
+      "path": "/python/foundational-ai/9/planning-vs-prediction",
+      "description": ""
+    },
+    {
+      "id": "failure-modes-of-llm-reasoning",
+      "title": "Failure modes of LLM reasoning",
+      "track": "foundational-ai",
+      "track_name": "Foundational AI",
+      "section": "Phase 9: Reasoning Models",
+      "path": "/python/foundational-ai/9/failure-modes-of-llm-reasoning",
+      "description": ""
+    },
+    {
+      "id": "what-is-ai",
+      "title": "What is AI?",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 0: What is AI?",
+      "path": "/python/traditional-ai-ml/0/what-is-ai",
+      "description": ""
+    },
+    {
+      "id": "rule-based-systems",
+      "title": "Rule-based systems",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 0: What is AI?",
+      "path": "/python/traditional-ai-ml/0/rule-based-systems",
+      "description": ""
+    },
+    {
+      "id": "search-algorithms",
+      "title": "Search algorithms",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 0: What is AI?",
+      "path": "/python/traditional-ai-ml/0/search-algorithms",
+      "description": ""
+    },
+    {
+      "id": "heuristics-and-cost",
+      "title": "Heuristics and cost",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 0: What is AI?",
+      "path": "/python/traditional-ai-ml/0/heuristics-and-cost",
+      "description": ""
+    },
+    {
+      "id": "knowledge-representation",
+      "title": "Knowledge representation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 0: What is AI?",
+      "path": "/python/traditional-ai-ml/0/knowledge-representation",
+      "description": ""
+    },
+    {
+      "id": "tabular-data-basics",
+      "title": "Tabular data basics",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/tabular-data-basics",
+      "description": ""
+    },
+    {
+      "id": "missing-values",
+      "title": "Missing values",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/missing-values",
+      "description": ""
+    },
+    {
+      "id": "outlier-detection",
+      "title": "Outlier detection",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/outlier-detection",
+      "description": ""
+    },
+    {
+      "id": "encoding-categorical-variables",
+      "title": "Encoding categorical variables",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/encoding-categorical-variables",
+      "description": ""
+    },
+    {
+      "id": "feature-scaling",
+      "title": "Feature scaling",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/feature-scaling",
+      "description": ""
+    },
+    {
+      "id": "train-test-split",
+      "title": "Train-test split",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/train-test-split",
+      "description": ""
+    },
+    {
+      "id": "exploratory-data-analysis",
+      "title": "Exploratory data analysis",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 1: Data Wrangling",
+      "path": "/python/traditional-ai-ml/1/exploratory-data-analysis",
+      "description": ""
+    },
+    {
+      "id": "simple-linear-regression",
+      "title": "Simple linear regression",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/simple-linear-regression",
+      "description": ""
+    },
+    {
+      "id": "multiple-linear-regression",
+      "title": "Multiple linear regression",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/multiple-linear-regression",
+      "description": ""
+    },
+    {
+      "id": "polynomial-regression",
+      "title": "Polynomial regression",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/polynomial-regression",
+      "description": ""
+    },
+    {
+      "id": "regularization-ridge",
+      "title": "Regularization: Ridge",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/regularization-ridge",
+      "description": ""
+    },
+    {
+      "id": "regularization-lasso",
+      "title": "Regularization: Lasso",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/regularization-lasso",
+      "description": ""
+    },
+    {
+      "id": "elastic-net",
+      "title": "Elastic Net",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/elastic-net",
+      "description": ""
+    },
+    {
+      "id": "regression-diagnostics",
+      "title": "Regression diagnostics",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 2: Supervised Learning: Regression",
+      "path": "/python/traditional-ai-ml/2/regression-diagnostics",
+      "description": ""
+    },
+    {
+      "id": "k-nearest-neighbors",
+      "title": "K-nearest neighbors",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/k-nearest-neighbors",
+      "description": ""
+    },
+    {
+      "id": "logistic-regression",
+      "title": "Logistic regression",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/logistic-regression",
+      "description": ""
+    },
+    {
+      "id": "decision-trees",
+      "title": "Decision trees",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/decision-trees",
+      "description": ""
+    },
+    {
+      "id": "support-vector-machines",
+      "title": "Support vector machines",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/support-vector-machines",
+      "description": ""
+    },
+    {
+      "id": "naive-bayes",
+      "title": "Naive Bayes",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/naive-bayes",
+      "description": ""
+    },
+    {
+      "id": "multiclass-strategies",
+      "title": "Multiclass strategies",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/multiclass-strategies",
+      "description": ""
+    },
+    {
+      "id": "imbalanced-classes",
+      "title": "Imbalanced classes",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 3: Supervised Learning: Classification",
+      "path": "/python/traditional-ai-ml/3/imbalanced-classes",
+      "description": ""
+    },
+    {
+      "id": "accuracy-and-its-limits",
+      "title": "Accuracy and its limits",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 4: Model Evaluation & Selection",
+      "path": "/python/traditional-ai-ml/4/accuracy-and-its-limits",
+      "description": ""
+    },
+    {
+      "id": "precision-recall-f1",
+      "title": "Precision, recall, F1",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 4: Model Evaluation & Selection",
+      "path": "/python/traditional-ai-ml/4/precision-recall-f1",
+      "description": ""
+    },
+    {
+      "id": "roc-and-auc",
+      "title": "ROC and AUC",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 4: Model Evaluation & Selection",
+      "path": "/python/traditional-ai-ml/4/roc-and-auc",
+      "description": ""
+    },
+    {
+      "id": "cross-validation",
+      "title": "Cross-validation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 4: Model Evaluation & Selection",
+      "path": "/python/traditional-ai-ml/4/cross-validation",
+      "description": ""
+    },
+    {
+      "id": "hyperparameter-tuning",
+      "title": "Hyperparameter tuning",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 4: Model Evaluation & Selection",
+      "path": "/python/traditional-ai-ml/4/hyperparameter-tuning",
+      "description": ""
+    },
+    {
+      "id": "bias-variance-tradeoff",
+      "title": "Bias-variance tradeoff",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 4: Model Evaluation & Selection",
+      "path": "/python/traditional-ai-ml/4/bias-variance-tradeoff",
+      "description": ""
+    },
+    {
+      "id": "k-means-clustering",
+      "title": "K-means clustering",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 5: Unsupervised Learning",
+      "path": "/python/traditional-ai-ml/5/k-means-clustering",
+      "description": ""
+    },
+    {
+      "id": "hierarchical-clustering",
+      "title": "Hierarchical clustering",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 5: Unsupervised Learning",
+      "path": "/python/traditional-ai-ml/5/hierarchical-clustering",
+      "description": ""
+    },
+    {
+      "id": "dbscan",
+      "title": "DBSCAN",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 5: Unsupervised Learning",
+      "path": "/python/traditional-ai-ml/5/dbscan",
+      "description": ""
+    },
+    {
+      "id": "pca-for-dimensionality-reduction",
+      "title": "PCA for dimensionality reduction",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 5: Unsupervised Learning",
+      "path": "/python/traditional-ai-ml/5/pca-for-dimensionality-reduction",
+      "description": ""
+    },
+    {
+      "id": "t-sne-visualization",
+      "title": "t-SNE visualization",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 5: Unsupervised Learning",
+      "path": "/python/traditional-ai-ml/5/t-sne-visualization",
+      "description": ""
+    },
+    {
+      "id": "anomaly-detection",
+      "title": "Anomaly detection",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 5: Unsupervised Learning",
+      "path": "/python/traditional-ai-ml/5/anomaly-detection",
+      "description": ""
+    },
+    {
+      "id": "bagging-intuition",
+      "title": "Bagging intuition",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/bagging-intuition",
+      "description": ""
+    },
+    {
+      "id": "random-forests",
+      "title": "Random forests",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/random-forests",
+      "description": ""
+    },
+    {
+      "id": "boosting-intuition",
+      "title": "Boosting intuition",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/boosting-intuition",
+      "description": ""
+    },
+    {
+      "id": "adaboost",
+      "title": "AdaBoost",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/adaboost",
+      "description": ""
+    },
+    {
+      "id": "gradient-boosting",
+      "title": "Gradient boosting",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/gradient-boosting",
+      "description": ""
+    },
+    {
+      "id": "xgboost",
+      "title": "XGBoost",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/xgboost",
+      "description": ""
+    },
+    {
+      "id": "stacking",
+      "title": "Stacking",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 6: Ensemble Methods",
+      "path": "/python/traditional-ai-ml/6/stacking",
+      "description": ""
+    },
+    {
+      "id": "feature-creation",
+      "title": "Feature creation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 7: Feature Engineering & Pipelines",
+      "path": "/python/traditional-ai-ml/7/feature-creation",
+      "description": ""
+    },
+    {
+      "id": "feature-selection",
+      "title": "Feature selection",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 7: Feature Engineering & Pipelines",
+      "path": "/python/traditional-ai-ml/7/feature-selection",
+      "description": ""
+    },
+    {
+      "id": "text-features",
+      "title": "Text features",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 7: Feature Engineering & Pipelines",
+      "path": "/python/traditional-ai-ml/7/text-features",
+      "description": ""
+    },
+    {
+      "id": "datetime-features",
+      "title": "Datetime features",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 7: Feature Engineering & Pipelines",
+      "path": "/python/traditional-ai-ml/7/datetime-features",
+      "description": ""
+    },
+    {
+      "id": "sklearn-pipelines",
+      "title": "Scikit-learn pipelines",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 7: Feature Engineering & Pipelines",
+      "path": "/python/traditional-ai-ml/7/sklearn-pipelines",
+      "description": ""
+    },
+    {
+      "id": "custom-transformers",
+      "title": "Custom transformers",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 7: Feature Engineering & Pipelines",
+      "path": "/python/traditional-ai-ml/7/custom-transformers",
+      "description": ""
+    },
+    {
+      "id": "time-series-basics",
+      "title": "Time series basics",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 8: Time Series & Sequential Data",
+      "path": "/python/traditional-ai-ml/8/time-series-basics",
+      "description": ""
+    },
+    {
+      "id": "autocorrelation",
+      "title": "Autocorrelation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 8: Time Series & Sequential Data",
+      "path": "/python/traditional-ai-ml/8/autocorrelation",
+      "description": ""
+    },
+    {
+      "id": "arima",
+      "title": "ARIMA",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 8: Time Series & Sequential Data",
+      "path": "/python/traditional-ai-ml/8/arima",
+      "description": ""
+    },
+    {
+      "id": "exponential-smoothing",
+      "title": "Exponential smoothing",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 8: Time Series & Sequential Data",
+      "path": "/python/traditional-ai-ml/8/exponential-smoothing",
+      "description": ""
+    },
+    {
+      "id": "forecasting-evaluation",
+      "title": "Forecasting evaluation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 8: Time Series & Sequential Data",
+      "path": "/python/traditional-ai-ml/8/forecasting-evaluation",
+      "description": ""
+    },
+    {
+      "id": "sequence-classification",
+      "title": "Sequence classification",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 8: Time Series & Sequential Data",
+      "path": "/python/traditional-ai-ml/8/sequence-classification",
+      "description": ""
+    },
+    {
+      "id": "markov-decision-processes",
+      "title": "Markov decision processes",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/markov-decision-processes",
+      "description": ""
+    },
+    {
+      "id": "value-functions",
+      "title": "Value functions",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/value-functions",
+      "description": ""
+    },
+    {
+      "id": "policy-iteration",
+      "title": "Policy iteration",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/policy-iteration",
+      "description": ""
+    },
+    {
+      "id": "q-learning",
+      "title": "Q-learning",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/q-learning",
+      "description": ""
+    },
+    {
+      "id": "sarsa",
+      "title": "SARSA",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/sarsa",
+      "description": ""
+    },
+    {
+      "id": "multi-armed-bandits",
+      "title": "Multi-armed bandits",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/multi-armed-bandits",
+      "description": ""
+    },
+    {
+      "id": "environment-design",
+      "title": "Environment design",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 9: Reinforcement Learning",
+      "path": "/python/traditional-ai-ml/9/environment-design",
+      "description": ""
+    },
+    {
+      "id": "bayesian-thinking",
+      "title": "Bayesian thinking",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 10: Probabilistic & Bayesian Methods",
+      "path": "/python/traditional-ai-ml/10/bayesian-thinking",
+      "description": ""
+    },
+    {
+      "id": "maximum-likelihood-estimation",
+      "title": "Maximum likelihood estimation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 10: Probabilistic & Bayesian Methods",
+      "path": "/python/traditional-ai-ml/10/maximum-likelihood-estimation",
+      "description": ""
+    },
+    {
+      "id": "map-estimation",
+      "title": "MAP estimation",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 10: Probabilistic & Bayesian Methods",
+      "path": "/python/traditional-ai-ml/10/map-estimation",
+      "description": ""
+    },
+    {
+      "id": "gaussian-mixture-models",
+      "title": "Gaussian mixture models",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 10: Probabilistic & Bayesian Methods",
+      "path": "/python/traditional-ai-ml/10/gaussian-mixture-models",
+      "description": ""
+    },
+    {
+      "id": "bayesian-optimization",
+      "title": "Bayesian optimization",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 10: Probabilistic & Bayesian Methods",
+      "path": "/python/traditional-ai-ml/10/bayesian-optimization",
+      "description": ""
+    },
+    {
+      "id": "model-serialization",
+      "title": "Model serialization",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 11: Productionizing ML",
+      "path": "/python/traditional-ai-ml/11/model-serialization",
+      "description": ""
+    },
+    {
+      "id": "data-drift-detection",
+      "title": "Data drift detection",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 11: Productionizing ML",
+      "path": "/python/traditional-ai-ml/11/data-drift-detection",
+      "description": ""
+    },
+    {
+      "id": "experiment-tracking",
+      "title": "Experiment tracking",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 11: Productionizing ML",
+      "path": "/python/traditional-ai-ml/11/experiment-tracking",
+      "description": ""
+    },
+    {
+      "id": "ab-testing-for-models",
+      "title": "A/B testing for models",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 11: Productionizing ML",
+      "path": "/python/traditional-ai-ml/11/ab-testing-for-models",
+      "description": ""
+    },
+    {
+      "id": "interpretability",
+      "title": "Interpretability",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 11: Productionizing ML",
+      "path": "/python/traditional-ai-ml/11/interpretability",
+      "description": ""
+    },
+    {
+      "id": "responsible-ai",
+      "title": "Responsible AI",
+      "track": "traditional-ai-ml",
+      "track_name": "Traditional AI/ML",
+      "section": "Phase 11: Productionizing ML",
+      "path": "/python/traditional-ai-ml/11/responsible-ai",
+      "description": ""
+    }
+  ]
+}
